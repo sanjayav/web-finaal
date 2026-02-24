@@ -1,9 +1,13 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Database, FileCheck, Share2, Shield, Lock } from "lucide-react";
+import BookDemoModal from "@/components/BookDemoModal";
 
 export default function HeroSection() {
+    const [demoOpen, setDemoOpen] = useState(false);
+
     return (
         <section className="relative min-h-screen bg-transparent text-slate-200 flex items-center overflow-hidden pt-20">
             {/* Organic/Noise Background Texture */}
@@ -36,11 +40,16 @@ export default function HeroSection() {
                         <button className="px-8 py-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg font-semibold transition-all flex items-center gap-2 shadow-xl shadow-emerald-900/20">
                             Explore Platform Flow <ArrowRight className="w-4 h-4" />
                         </button>
-                        <button className="px-8 py-4 bg-white/5 border border-emerald-500/30 hover:bg-white/10 text-emerald-100 rounded-lg font-semibold transition-all shadow-sm backdrop-blur-sm">
+                        <button
+                            onClick={() => setDemoOpen(true)}
+                            className="px-8 py-4 bg-white/5 border border-emerald-500/30 hover:bg-white/10 text-emerald-100 rounded-lg font-semibold transition-all shadow-sm backdrop-blur-sm"
+                        >
                             View Live Demo
                         </button>
                     </div>
                 </motion.div>
+
+                <BookDemoModal isOpen={demoOpen} onClose={() => setDemoOpen(false)} />
 
                 {/* Animated Abstract System Diagram */}
                 <div className="relative h-[600px] w-full flex items-center justify-center">

@@ -341,15 +341,17 @@ const Header = () => {
                                                 titleClassName="text-[14px] font-bold text-slate-900"
                                                 descClassName="text-[13px] text-slate-500"
                                             />
-                                            <MenuItem
-                                                icon={<Briefcase className="w-5 h-5 text-emerald-600" strokeWidth={2} />}
-                                                title="Careers"
-                                                description="Join our mission for the planet."
-                                                iconBg="bg-emerald-50 w-10 h-10 rounded-lg"
-                                                vertical={false}
-                                                titleClassName="text-[14px] font-bold text-slate-900"
-                                                descClassName="text-[13px] text-slate-500"
-                                            />
+                                            <Link href="/careers" className="block">
+                                                <MenuItem
+                                                    icon={<Briefcase className="w-5 h-5 text-emerald-600" strokeWidth={2} />}
+                                                    title="Careers"
+                                                    description="Join our mission for the planet."
+                                                    iconBg="bg-emerald-50 w-10 h-10 rounded-lg"
+                                                    vertical={false}
+                                                    titleClassName="text-[14px] font-bold text-slate-900"
+                                                    descClassName="text-[13px] text-slate-500"
+                                                />
+                                            </Link>
                                         </div>
                                     </div>
                                 </NavigationMenuContent>
